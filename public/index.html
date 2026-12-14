@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#091727">
+  <meta name="description" content="Bandingkan tenaga, harga, mesin, dan akselerasi mobil sport lewat galeri, grafik, dan katalog SUPERCAR INDEX.">
+  <title>SUPERCAR INDEX — Galeri &amp; Analitik Mobil Sport</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" href="vendor/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/audi.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/chart.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#ringkasan"><img width="42" height="27" src="assets/mark.svg" alt=""><strong>SUPERCAR</strong> INDEX</a>
+    <nav class="glass" aria-label="Utama">
+      <a href="#ringkasan" aria-current="location"><i data-icon="home"></i>Ringkasan</a>
+      <a href="#analitik"><i data-icon="chart"></i>Analitik</a>
+      <a href="#katalog"><i data-icon="grid"></i>Katalog</a>
+    </nav>
+    <div class="tools">
+      <button class="glass filter" aria-label="Filter kendaraan" data-filter><i data-icon="tune"></i><span>Filter</span><b hidden></b></button>
+      <button class="glass round" id="about" aria-label="Tentang data"><i data-icon="info"></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="ringkasan" aria-label="Ringkasan">
+      <div class="stage" aria-label="Galeri pilihan" role="region">
+        <div class="scene"><img src="assets/audi.webp" fetchpriority="high" alt="Ilustrasi Audi R8" width="1672" height="941"></div>
+        <div class="glow"></div>
+        <div class="heading">
+          <div class="emblem" aria-hidden="true"></div>
+          <h1><button id="featured" aria-haspopup="dialog"><span id="carname" aria-live="polite">SUPERCAR INDEX</span><i data-icon="down"></i></button></h1>
+        </div>
+        <dl id="specs"></dl>
+        <div class="zoom">
+          <button class="round glass" id="plus" aria-label="Perbesar"><i data-icon="plus"></i></button>
+          <button class="round glass" id="minus" aria-label="Perkecil"><i data-icon="minus"></i></button>
+          <button class="round glass" id="expand" aria-label="Layar penuh"><i data-icon="expand"></i></button>
+        </div>
+        <div class="arc" aria-hidden="true"></div>
+        <div class="pager">
+          <button class="round glass" id="prev" aria-label="Mobil sebelumnya"><i data-icon="left"></i></button>
+          <span id="counter"></span>
+          <button class="round glass" id="next" aria-label="Mobil berikutnya"><i data-icon="right"></i></button>
+        </div>
+      </div>
+      <div id="status" role="status">Memuat data…</div>
+      <div class="wrap" id="stats" aria-live="polite"></div>
+    </section>
+    <section class="wrap" id="analitik">
+      <div class="title"><h2>Analitik</h2><button class="glass filter" data-filter><i data-icon="tune"></i>Filter<b hidden></b></button></div>
+      <div class="selection"></div>
+      <div id="plots">
+        <article class="glass"><div class="title"><h3>Tenaga per merek</h3><select id="limit" aria-label="Jumlah merek"><option value="8">8 teratas</option><option value="99">Semua</option></select></div><p>Rata-rata tenaga (HP)</p><div class="bars"><div class="plot"><canvas id="bar" role="img" aria-label="Diagram batang rata-rata HP per merek"></canvas></div></div></article>
+        <article class="glass"><h3>Tren tenaga</h3><p>Rata-rata tenaga (HP) menurut tahun model</p><div class="plot"><canvas id="line" role="img" aria-label="Grafik garis rata-rata HP per tahun model"></canvas></div></article>
+        <article class="glass"><h3>Komposisi merek</h3><p>Porsi entri kendaraan (%)</p><div class="piebox"><div class="plot"><canvas id="pie" role="img" aria-label="Diagram lingkaran porsi merek"></canvas></div><div id="legend"></div></div></article>
+        <article class="glass"><h3>Harga dan tenaga</h3><p>Harga (USD, skala log) terhadap tenaga (HP)</p><div class="plot"><canvas id="scatter" role="img" aria-label="Diagram sebar harga dan tenaga"></canvas></div></article>
+      </div>
+    </section>
+    <section class="wrap" id="katalog">
+      <div class="title"><h2>Katalog <small id="total"></small></h2><button class="glass filter" data-filter><i data-icon="tune"></i>Filter<b hidden></b></button></div>
+      <div class="searchbar">
+        <label><i data-icon="search"></i><input type="search" id="query" maxlength="50" placeholder="Cari merek atau model" aria-label="Cari merek atau model"></label>
+        <select id="sort" aria-label="Urutkan kendaraan">
+          <option value="id">Urutan sumber</option><option value="make">Merek A–Z</option><option value="-make">Merek Z–A</option>
+          <option value="-year">Tahun terbaru</option><option value="year">Tahun terlama</option>
+          <option value="-price">Harga tertinggi</option><option value="price">Harga terendah</option>
+          <option value="-hp">Tenaga tertinggi</option><option value="hp">Tenaga terendah</option><option value="sprint">Akselerasi tercepat</option>
+        </select>
+      </div>
+      <div class="selection"></div>
+      <div class="glass sheet">
+        <table aria-label="Spesifikasi kendaraan"><thead><tr><th>Mobil</th><th>Tahun</th><th>Mesin</th><th>Tenaga</th><th>Torsi</th><th>0–60 mph</th><th>Harga (USD)</th><th aria-label="Detail"></th></tr></thead><tbody></tbody></table>
+        <div class="pages"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>SUPERCAR INDEX</span><a href="https://www.kaggle.com/datasets/rkiattisak/sports-car-prices-dataset" rel="noopener" target="_blank">Kiattisak Rattanaporn · Kaggle ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 ↗</a></footer>
+  <dialog id="filters" aria-labelledby="filterTitle">
+    <div class="title"><h2 id="filterTitle">Filter kendaraan</h2><button class="round glass close" aria-label="Tutup"><i data-icon="close"></i></button></div>
+    <form>
+      <label>Merek<select name="make"><option value="">Semua merek</option></select></label>
+      <label>Tahun model<select name="year"><option value="">Semua tahun</option></select></label>
+      <fieldset><legend>Harga (USD)</legend><input name="low" type="number" min="0" aria-label="Harga minimum"><span>–</span><input name="high" min="0" type="number" aria-label="Harga maksimum"></fieldset>
+      <fieldset><legend>Tenaga (HP)</legend><input name="min" type="number" min="0" aria-label="HP minimum"><span>–</span><input name="max" min="0" type="number" aria-label="HP maksimum"></fieldset>
+      <p id="preview" aria-live="polite"></p>
+      <div class="actions"><button type="reset" class="glass">Atur ulang</button><button class="primary">Terapkan</button></div>
+    </form>
+  </dialog>
+  <dialog id="details" aria-labelledby="detailTitle"><button class="round glass close" aria-label="Tutup"><i data-icon="close"></i></button><div id="body"></div></dialog>
+  <dialog id="viewer" aria-label="Galeri layar penuh"><div class="mount"></div></dialog>
+</body>
+</html>

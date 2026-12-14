@@ -1,0 +1,13 @@
+{
+  "name": "supercar-index",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/qa.cjs",
+    "screenshots": "node tests/screenshots.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0"
+  }
+}
