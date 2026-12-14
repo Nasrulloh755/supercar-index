@@ -40,10 +40,14 @@ export function picture(car,media,lazy=false){
   img.decoding='async'
   img.loading=lazy?'lazy':'eager'
   img.onerror=()=>{
+    if(lazy && img.getAttribute('src').startsWith('thumbs/')){
+      img.src=source(media)
+      return
+    }
     missing.add(key)
     img.replaceWith(blank())
   }
-  img.src=source(media)
+  img.src=lazy?'thumbs/'+media.id+'.webp':source(media)
   return img
 }
 

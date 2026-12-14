@@ -175,12 +175,21 @@ async function main(){
       await p.click('#status button')
       await p.waitForSelector('#stats strong')
       console.log('Error recovery OK')
-      await p.route('**/photos/*.webp',r=>r.abort())
-      await p.reload()
-      await p.waitForSelector('.scene .unavailable')
-      assert(await p.isHidden('.zoom'))
-      await p.click('#featured')
-      assert(await p.isVisible('#detail-photo .unavailable'))
+      await p.route('**/thumbs/*.webp',r=>r.abort())
+      await p.locator('#galeri').scrollIntoViewIfNeeded()
+      await p.waitForFunction(()=>Array.from(document.querySelectorAll('.cover img')).some(img=>
+        img.getAttribute('src').startsWith('photos/') && img.naturalWidth>=1280))
+      console.log('HD preview fallback OK')
+      await p.close()
+      // Isolate the all-images-offline test from the decoded preview in memory.
+      const offline=await browser.newPage()
+      await offline.route('**/*.webp',r=>r.abort())
+      await offline.goto(url)
+      await offline.waitForSelector('.scene .unavailable')
+      assert(await offline.isHidden('.zoom'))
+      await offline.click('#featured')
+      assert(await offline.isVisible('#detail-photo .unavailable'))
+      await offline.close()
       console.log('Image fallback OK')
     }
   }finally{await browser.close()}

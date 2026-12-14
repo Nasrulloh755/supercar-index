@@ -74,20 +74,21 @@ Buka [localhost](http://127.0.0.1:4187). Gunakan HTTP agar modul JavaScript dan 
 npm ci
 npm test
 npm run screenshots
+node tests/decode.cjs https://supercar-index.vercel.app
 node tests/qa.cjs https://supercar-index.vercel.app
 ```
 
 Skrip audit memeriksa objek Git, indeks, berkas terlacak, pesan dan alamat commit dengan pola lokal tanpa mencetak nilai rahasia. Kontak lama pada commit awal GitHub ditandai untuk peninjauan. Pemeriksaan pola tidak menjamin semua jenis informasi sensitif terdeteksi.
 
-Pengujian Playwright memeriksa 15 halaman galeri, pencarian lintas bagian dan jalur menuju katalog, lalu mencocokkan KPI dengan data, memeriksa grafik dan tooltip, menguji galeri, navigasi, filter, pencarian, pengurutan, halaman, detail, data kosong dan kesalahan konsol. Uji lokal juga menjalankan axe-core dan menyimulasikan kegagalan unduhan data. Tangkapan layar dibuat di `screenshots/`. Hasil simulasi Chrome bukan pengukuran pengguna nyata atau audit aksesibilitas manual.
+Pengujian Playwright memeriksa 15 halaman galeri, pencarian lintas bagian dan jalur menuju katalog, lalu mencocokkan KPI dengan data, memeriksa grafik dan tooltip, menguji galeri, navigasi, filter, pencarian, pengurutan, halaman, detail, data kosong dan kesalahan konsol. Uji lokal juga menjalankan axe-core dan menyimulasikan kegagalan unduhan data. Tangkapan layar dibuat di `screenshots/`. Pengujian produksi tanpa login mencakup 1440 × 900 dan 390 × 844 piksel. Pemeriksaan lebar halaman juga mencakup 320, 375, 768 dan 1280 piksel. Chrome berhasil mendekode 178 foto utama dan 178 pratinjau dari domain publik. Hasil simulasi Chrome tidak menggantikan pengukuran pengguna nyata atau audit aksesibilitas manual.
 
 ## Publikasi dan lisensi aset
 
-Vercel melayani isi direktori `public/` secara statis. Konfigurasi [vercel.json](vercel.json) menentukan direktori keluaran dan header saat proyek diimpor dari akar repo. Rilis awal dikirim langsung melalui plugin Vercel. Paket npm hanya dipakai untuk pengujian.
+Vercel melayani isi direktori `public/` secara statis. Konfigurasi [vercel.json](vercel.json) menentukan direktori keluaran dan header saat proyek diimpor dari akar repo. Rilis awal dikirim langsung melalui plugin Vercel. Paket npm hanya dipakai untuk pengujian. Untuk membuat ulang pratinjau secara opsional, sediakan Sharp 0.35.6 lalu jalankan `node scripts/thumbnails.cjs`.
 
 - Data asli dan hasil pengolahannya mengikuti [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Perubahan dijelaskan di atas.
 - Chart.js 4.5.1 memakai [lisensi MIT](public/vendor/chart-LICENSE.md). Bundel mencakup @kurkle/color 0.3.2 (MIT, Jukka Kurkela). Komentar lisensi dipertahankan dan referensi peta sumber dihapus.
 - Font Inter Latin variabel dari @fontsource-variable/inter 5.3.2 menggunakan [SIL Open Font License 1.1](public/vendor/inter-LICENSE.txt).
 - Semua 178 foto model berasal dari [Wikimedia Commons](https://commons.wikimedia.org/). [FOTO.md](FOTO.md) memuat sumber, nama kreator, dan lisensi per berkas. Setiap versi hasil konversi WebP mengikuti lisensi foto sumbernya. Nama, desain dan merek dagang kendaraan tetap milik pemegang hak masing-masing.
-- Ukuran minimum gambar 1280 × 720 piksel. WebP dikompresi, disesuaikan resolusinya, dan tidak memuat EXIF atau XMP. Antarmuka dapat memotong tepi foto di kartu. Tampilan penuh menampilkan seluruh bingkai. Foto merupakan referensi visual berdasarkan model dan generasi yang dapat diidentifikasi. Tidak tersedia VIN atau penanda generasi di CSV. Tahun pemotretan, warna, bodi, varian dan tahun spesifikasi dapat berbeda. Entri yang meragukan diberi keterangan tambahan di detail. Contohnya Tesla Roadster ditampilkan sebagai prototipe.
+- Ukuran minimum foto utama 1280 × 720 piksel. Setiap kartu memuat pratinjau WebP selebar maksimal 420 piksel dari foto yang sama. Pratinjau mengikuti lisensi foto utama. Jika pratinjau tidak tersedia, kartu mencoba berkas HD sebelum menampilkan penanda. WebP dikompresi, disesuaikan resolusinya, dan tidak memuat EXIF atau XMP. Antarmuka dapat memotong tepi foto di kartu. Tampilan penuh menampilkan seluruh bingkai. Foto merupakan referensi visual berdasarkan model dan generasi yang dapat diidentifikasi. Tidak tersedia VIN atau penanda generasi di CSV. Tahun pemotretan, warna, bodi, varian dan tahun spesifikasi dapat berbeda. Entri yang meragukan diberi keterangan tambahan di detail. Contohnya Tesla Roadster ditampilkan sebagai prototipe.
 - Monogram, ikon garis dan elemen instrumen dibuat dalam SVG untuk proyek ini. Referensi arah visual adalah CarWhisperer karya Fantik Studio dari tangkapan layar yang diberikan pengguna. Gambar referensi tidak didistribusikan.

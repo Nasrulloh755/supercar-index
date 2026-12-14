@@ -5,6 +5,7 @@ const url=process.argv[2]||'http://127.0.0.1:4187'
  try{
  for(const [width,height] of [[1440,900],[390,844],[768,1024],[375,812],[320,700],[1280,720]]){
  const page=await browser.newPage({viewport:{width,height},isMobile:width<500,hasTouch:width<500})
+ page.setDefaultTimeout(60000)
  page.on('console',msg=>{if(msg.type()==='error'||msg.type()==='warning')console.log(msg.text().slice(0,200))})
  page.on('pageerror',err=>console.log(err))
  page.on('response',res=>{if(res.status()>=400)console.log(res.status(),res.url())})
@@ -17,6 +18,7 @@ const url=process.argv[2]||'http://127.0.0.1:4187'
  if(width===1440||width===390)await page.screenshot({path:'screenshots/'+screen+'.png'})
  await page.evaluate(()=>document.querySelector('#galeri').scrollIntoView({behavior:'instant'}))
  await page.waitForFunction(()=>Array.from(document.querySelectorAll('.cover')).slice(0,2).every(el=>el.querySelector('img')?.naturalWidth))
+ await page.waitForFunction(()=>[...document.querySelectorAll('.cover')].filter(el=>el.getBoundingClientRect().top<innerHeight).every(el=>el.querySelector('img')?.naturalWidth))
  await page.waitForTimeout(650)
  if(width===1440||width===390)await page.screenshot({path:'screenshots/galeri-'+screen+'.png'})
  await page.evaluate(async()=>{

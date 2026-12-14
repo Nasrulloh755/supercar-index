@@ -23,6 +23,12 @@ class MediaTest(unittest.TestCase):
                 self.assertRegex(item['id'], r'^\d{3}$')
                 path = ROOT / 'photos' / (item['id'] + '.webp')
                 paths.add(path)
+                thumb = (ROOT / 'thumbs' / path.name).read_bytes()
+                self.assertEqual(thumb[8:16], b'WEBPVP8 ')
+                self.assertLessEqual(int.from_bytes(thumb[26:28],'little') & 16383,420)
+                self.assertLessEqual(int.from_bytes(thumb[28:30],'little') & 16383,280)
+                self.assertNotIn(b'EXIF', thumb)
+                self.assertNotIn(b'XMP ', thumb)
                 b = path.read_bytes()
                 hashes.add(hashlib.sha256(b).digest())
                 self.assertEqual(b[:4], b'RIFF')
@@ -40,6 +46,7 @@ class MediaTest(unittest.TestCase):
                 self.assertEqual(urlsplit(item['terms']).netloc, 'creativecommons.org')
                 self.assertRegex(item['license'], r'^CC(?:0| BY(?:-SA)? [234]\.0(?: (?:de|it))?)$')
         self.assertEqual(len(hashes), len(names))
+        self.assertEqual({p.name for p in paths},{p.name for p in (ROOT/'thumbs').glob('*.webp')})
         self.assertEqual(paths,set((ROOT/'photos').glob('*.webp')))
 
 
