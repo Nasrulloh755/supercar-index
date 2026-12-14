@@ -1,0 +1,1803 @@
+{
+ "Porsche 911": {
+  "id": "001",
+  "artist": "MrWalkr",
+  "title": "Porsche 911 (992) Carrera GTS.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_911_(992)_Carrera_GTS.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 747,
+  "note": "Foto memperlihatkan Carrera GTS generasi 992."
+ },
+ "Lamborghini Huracan": {
+  "id": "002",
+  "artist": "MrWalkr",
+  "title": "2022 Lamborghini Huracan EVO Orange.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Huracan_EVO_Orange.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 832
+ },
+ "Ferrari 488 GTB": {
+  "id": "003",
+  "artist": "Alexandre Prevot",
+  "title": "Ferrari 488 GTB (55069717742) (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Ferrari_488_GTB_(55069717742)_(cropped).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 802,
+  "note": "Tahun 2022 adalah label CSV. Foto memperlihatkan 488 GTB."
+ },
+ "Audi R8": {
+  "id": "004",
+  "artist": "Vauxford",
+  "title": "2020 Audi R8 V10 5.2 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Audi_R8_V10_5.2_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 769
+ },
+ "McLaren 720S": {
+  "id": "005",
+  "artist": "Vauxford",
+  "title": "2018 McLaren 720S V8 S-A 4.0.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1451,
+  "height": 720
+ },
+ "BMW M8": {
+  "id": "006",
+  "artist": "Alexander Migl",
+  "title": "BMW M8 Competition IMG 3363.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_M8_Competition_IMG_3363.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1516,
+  "height": 720
+ },
+ "Mercedes-Benz AMG GT": {
+  "id": "007",
+  "artist": "Damian B Oh",
+  "title": "Mercedes-AMG GT C190 Selenite Grey (2).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_C190_Selenite_Grey_(2).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Chevrolet Corvette": {
+  "id": "008",
+  "artist": "Alexander Migl",
+  "title": "Chevrolet Corvette C8 IAA 2021 1X7A0156.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 751
+ },
+ "Ford Mustang Shelby GT500": {
+  "id": "009",
+  "artist": "MrWalkr",
+  "title": "2020 Ford Mustang Shelby GT500 GT101.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Ford_Mustang_Shelby_GT500_GT101.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 933
+ },
+ "Nissan GT-R Nismo": {
+  "id": "010",
+  "artist": "Kazyakuruma",
+  "title": "Nissan GT-R Nismo (R35), 2022, front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Nissan_GT-R_Nismo_(R35),_2022,_front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 864
+ },
+ "Aston Martin DB11": {
+  "id": "011",
+  "artist": "Vauxford",
+  "title": "2018 Aston Martin DB11 V8 Automatic 4.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Aston_Martin_DB11_V8_Automatic_4.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1592,
+  "height": 720
+ },
+ "Bugatti Chiron": {
+  "id": "012",
+  "artist": "Calreyn88",
+  "title": "Bugatti Chiron 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 767
+ },
+ "Dodge Challenger SRT Hellcat": {
+  "id": "013",
+  "artist": "Reinhold Möller",
+  "title": "Dodge Challenger SRT Hellcat 2015-20180909-RM-171851.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT_Hellcat_2015-20180909-RM-171851.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 918
+ },
+ "Jaguar F-Type": {
+  "id": "014",
+  "artist": "Liam Walker",
+  "title": "2021 Jaguar F-Type R-Dynamic facelift.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Jaguar_F-Type_R-Dynamic_facelift.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 857
+ },
+ "Koenigsegg Jesko": {
+  "id": "015",
+  "artist": "Calreyn88",
+  "title": "2023 Koenigsegg Jesko Attack 1.jpg",
+  "license": "CC0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Koenigsegg_Jesko_Attack_1.jpg",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "width": 1440,
+  "height": 871,
+  "note": "Foto memperlihatkan varian Jesko Attack."
+ },
+ "Lexus LC 500": {
+  "id": "016",
+  "artist": "Mr.choppers",
+  "title": "2023 Lexus LC500 in Atomic Silver, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 808
+ },
+ "Lotus Evora GT": {
+  "id": "017",
+  "artist": "Mr.choppers",
+  "title": "2020 Lotus Evora GT, Monaco White, front right.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Lotus_Evora_GT,_Monaco_White,_front_right.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 888
+ },
+ "Maserati GranTurismo": {
+  "id": "018",
+  "artist": "Vauxford",
+  "title": "2018 Maserati GranTurismo Sport Automatic 4.7 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Maserati_GranTurismo_Sport_Automatic_4.7_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 820,
+  "note": "Foto GranTurismo generasi pertama. Sumber mencampur tahun dan jenis penggerak sehingga generasi beberapa entri tidak pasti."
+ },
+ "Porsche Boxster": {
+  "id": "019",
+  "artist": "Vauxford",
+  "title": "2018 Porsche 718 Boxster S S-A 2.5 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1569,
+  "height": 720
+ },
+ "Alfa Romeo Giulia Quadrifoglio": {
+  "id": "020",
+  "artist": "Vauxford",
+  "title": "2017 Alfa Romeo Giulia V6 Biturbo Quadrifoglio 2.9.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Alfa_Romeo_Giulia_V6_Biturbo_Quadrifoglio_2.9.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 813
+ },
+ "Ariel Atom": {
+  "id": "021",
+  "artist": "Calreyn88",
+  "title": "2021 Ariel Atom 4.jpg",
+  "license": "CC BY 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Ariel_Atom_4.jpg",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "width": 1440,
+  "height": 931
+ },
+ "Bentley Continental GT": {
+  "id": "022",
+  "artist": "Vauxford",
+  "title": "2019 Bentley Continental GT Coupe 6.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Bentley_Continental_GT_Coupe_6.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1530,
+  "height": 720
+ },
+ "McLaren Artura": {
+  "id": "023",
+  "artist": "Alexander Migl",
+  "title": "McLaren Artura IAA 2021 1X7A0137.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:McLaren_Artura_IAA_2021_1X7A0137.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1053
+ },
+ "Mercedes-AMG SLS AMG": {
+  "id": "024",
+  "artist": "Christian Schmitt",
+  "title": "Mercedes SLS AMG gullwing grey.jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes_SLS_AMG_gullwing_grey.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 959,
+  "note": "Foto SLS AMG generasi C197. Tahun dalam CSV tidak dapat dijadikan bukti tahun produksi."
+ },
+ "Pagani Huayra": {
+  "id": "025",
+  "artist": "Nic Redhead",
+  "title": "Pagani Huayra at Goodwood 2014 001.jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_at_Goodwood_2014_001.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 989
+ },
+ "Polestar 1": {
+  "id": "026",
+  "artist": "Mr.choppers",
+  "title": "2021 Polestar 1 in Magnesium, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Polestar_1_in_Magnesium,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 819
+ },
+ "Rimac Nevera": {
+  "id": "027",
+  "artist": "MrWalkr",
+  "title": "Rimac Nevera.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 789
+ },
+ "Porsche Cayman GT4": {
+  "id": "028",
+  "artist": "Alexander Migl",
+  "title": "Porsche 718 Cayman GT4 at IAA 2019 IMG 0257.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_at_IAA_2019_IMG_0257.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1578,
+  "height": 720
+ },
+ "Lamborghini Aventador SVJ": {
+  "id": "029",
+  "artist": "Calreyn88",
+  "title": "2019 Lamborghini Aventador SVJ 2.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Lamborghini_Aventador_SVJ_2.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 735
+ },
+ "Ferrari SF90 Stradale": {
+  "id": "030",
+  "artist": "Alexandre Prevot",
+  "title": "Red 2019 Ferrari SF90 Stradale (48264238897) (cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 741
+ },
+ "Audi RS7": {
+  "id": "031",
+  "artist": "Alexander Migl",
+  "title": "Audi RS7 C8 at IAA 2019 IMG 0307.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_at_IAA_2019_IMG_0307.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 957
+ },
+ "BMW M4": {
+  "id": "032",
+  "artist": "Vauxford",
+  "title": "2021 BMW M4 Competition Automatic 3.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 741
+ },
+ "Mercedes-Benz SLS AMG": {
+  "id": "033",
+  "artist": "M 93",
+  "title": "Mercedes-Benz SLS AMG (C 197) – Frontansicht geöffnet, 10. August 2011, Düsseldorf.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "width": 1440,
+  "height": 931,
+  "note": "Foto SLS AMG generasi C197. Tahun dalam CSV tidak dapat dijadikan bukti tahun produksi."
+ },
+ "Chevrolet Camaro ZL1": {
+  "id": "034",
+  "artist": "Alexander Migl",
+  "title": "Chevrolet Camaro ZL1 1X7A7989.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_ZL1_1X7A7989.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 963
+ },
+ "Ford GT": {
+  "id": "035",
+  "artist": "Latvian98",
+  "title": "2017 Ford GT front.JPG",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Ford_GT_front.JPG",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Nissan 370Z Nismo": {
+  "id": "036",
+  "artist": "Alexander Migl",
+  "title": "Nismo 370Z DSC 8254.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Nismo_370Z_DSC_8254.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 726
+ },
+ "Porsche Taycan 4S": {
+  "id": "037",
+  "artist": "Vauxford",
+  "title": "2020 Porsche Taycan 4S 79kWh Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1669,
+  "height": 720
+ },
+ "Lamborghini Urus": {
+  "id": "038",
+  "artist": "MrWalkr",
+  "title": "2021 Lamborghini Urus Pearl Capsule.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Lamborghini_Urus_Pearl_Capsule.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1089
+ },
+ "Ferrari Roma": {
+  "id": "039",
+  "artist": "Mr.choppers",
+  "title": "2021 Ferrari Roma in Rosso Fiorano, front right.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Ferrari_Roma_in_Rosso_Fiorano,_front_right.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 871
+ },
+ "Audi RS3": {
+  "id": "040",
+  "artist": "Alexander-93",
+  "title": "Audi RS3 8Y IMG 8400.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS3_8Y_IMG_8400.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 832
+ },
+ "McLaren GT": {
+  "id": "041",
+  "artist": "Alexander Migl",
+  "title": "McLaren GT IMG 0005.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:McLaren_GT_IMG_0005.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1569,
+  "height": 720
+ },
+ "BMW i8": {
+  "id": "042",
+  "artist": "Alexander-93",
+  "title": "BMW i8 1X7A6839.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_i8_1X7A6839.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1479,
+  "height": 720,
+  "note": "Generasi I12. Beberapa tahun model di CSV perlu diverifikasi."
+ },
+ "Mercedes-Benz CLS63 AMG": {
+  "id": "043",
+  "artist": "Qwerty242",
+  "title": "Mercedes Benz CLS 63 AMG 4Matic 2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_CLS_63_AMG_4Matic_2013.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1664,
+  "height": 720,
+  "note": "Foto generasi C218. Tahun pada CSV perlu diverifikasi."
+ },
+ "Porsche Cayman": {
+  "id": "044",
+  "artist": "Vauxford",
+  "title": "2018 Porsche 718 Cayman S S-A 2.5 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1622,
+  "height": 720
+ },
+ "McLaren 570S": {
+  "id": "045",
+  "artist": "Mr.choppers",
+  "title": "2017 McLaren 570S, blue, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_McLaren_570S,_blue,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 878
+ },
+ "Mercedes-Benz AMG C63": {
+  "id": "046",
+  "artist": "Alexander-93",
+  "title": "Mercedes-AMG C 63 (S205) IMG 9034.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63_(S205)_IMG_9034.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1481,
+  "height": 720
+ },
+ "Chevrolet Camaro SS": {
+  "id": "047",
+  "artist": "Yahya S.",
+  "title": "2016 Chevrolet Camaro SS (1).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2016_Chevrolet_Camaro_SS_(1).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 957
+ },
+ "Ford Mustang GT": {
+  "id": "048",
+  "artist": "Vauxford",
+  "title": "2019 Ford Mustang GT 5.0 facelift Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Ford_Mustang_GT_5.0_facelift_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 843
+ },
+ "Aston Martin Vantage": {
+  "id": "049",
+  "artist": "Vauxford",
+  "title": "2019 Aston Martin Vantage V8 Automatic 4.0 (1).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_Vantage_V8_Automatic_4.0_(1).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 721
+ },
+ "Porsche Panamera": {
+  "id": "050",
+  "artist": "Shirley 501JFW",
+  "title": "JAIA18 Porsche Panamera 4 E-Hybrid 97ABE1 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:JAIA18_Porsche_Panamera_4_E-Hybrid_97ABE1_1.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 810,
+  "note": "Foto Panamera 4 E-Hybrid generasi 971."
+ },
+ "Audi S5": {
+  "id": "051",
+  "artist": "Kevauto",
+  "title": "2018 Audi S5 sedan front 4.11.18.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Audi_S5_sedan_front_4.11.18.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1522,
+  "height": 720
+ },
+ "McLaren 600LT": {
+  "id": "052",
+  "artist": "Adrian4297",
+  "title": "600LT Orange.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:600LT_Orange.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1680,
+  "height": 1120
+ },
+ "BMW M5": {
+  "id": "053",
+  "artist": "Mr.choppers",
+  "title": "2019 BMW M5 Competition in Silver, front right (US).jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_BMW_M5_Competition_in_Silver,_front_right_(US).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 806
+ },
+ "Audi RS5": {
+  "id": "054",
+  "artist": "Alexander-93",
+  "title": "Audi RS5 Sportback 5F FL IMG 8131.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS5_Sportback_5F_FL_IMG_8131.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 732
+ },
+ "BMW M2": {
+  "id": "055",
+  "artist": "Matti Blume",
+  "title": "BMW M2, IAA 2017, Frankfurt (1Y7A3531).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_M2,_IAA_2017,_Frankfurt_(1Y7A3531).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1000
+ },
+ "Dodge Challenger SRT Hellcat Redeye": {
+  "id": "056",
+  "artist": "Calreyn88",
+  "title": "2019 Dodge Challenger Hellcat RedEye.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Dodge_Challenger_Hellcat_RedEye.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 918
+ },
+ "Lamborghini Aventador": {
+  "id": "057",
+  "artist": "Vauxford",
+  "title": "2015 Lamborghini Aventador LP700-4 Pirelli Edition 6.5 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1695,
+  "height": 720
+ },
+ "Mercedes-Benz C63 AMG": {
+  "id": "058",
+  "artist": "Alexander Migl",
+  "title": "Mercedes-AMG C 63 (A205) IMG 2983.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63_(A205)_IMG_2983.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 867
+ },
+ "Nissan 370Z": {
+  "id": "059",
+  "artist": "Kevauto",
+  "title": "2020 Nissan 370Z 50th Anniversary Edition front NYIAS 2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Nissan_370Z_50th_Anniversary_Edition_front_NYIAS_2019.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 789
+ },
+ "Audi TT RS": {
+  "id": "060",
+  "artist": "Kevauto",
+  "title": "2019 Audi TT RS with Technical Specification front NYIAS 2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Audi_TT_RS_with_Technical_Specification_front_NYIAS_2019.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 884
+ },
+ "Chevrolet Corvette Stingray": {
+  "id": "061",
+  "artist": "Don DeBold",
+  "title": "Chevrolet Corvette C8 Stingray blue.jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_Stingray_blue.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 810
+ },
+ "Ferrari F8 Tributo": {
+  "id": "062",
+  "artist": "Sam N",
+  "title": "2020 Ferrari F8 Tributo 3.9.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_3.9.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1821,
+  "height": 720
+ },
+ "Ford Mustang Mach 1": {
+  "id": "063",
+  "artist": "Vauxford",
+  "title": "2021 Ford Mustang Mach 1 Automatic 5.0.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach_1_Automatic_5.0.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1534,
+  "height": 720
+ },
+ "Porsche 718 Cayman": {
+  "id": "064",
+  "artist": "Vauxford",
+  "title": "2018 Porsche 718 Cayman GTS 2.5.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_GTS_2.5.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 767
+ },
+ "Acura NSX": {
+  "id": "065",
+  "artist": "Kevauto",
+  "title": "2022 Acura NSX Type S, front 5.4.25.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Acura_NSX_Type_S,_front_5.4.25.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 788,
+  "note": "Foto NSX Type S generasi kedua."
+ },
+ "Mazda MX-5 Miata": {
+  "id": "066",
+  "artist": "Alexander-93",
+  "title": "Mazda MX-5 (ND) 1X7A7471.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_(ND)_1X7A7471.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 830
+ },
+ "Porsche 718 Cayman GT4": {
+  "id": "067",
+  "artist": "MrWalkr",
+  "title": "2021 Porsche 718 Cayman GT4 Red 982.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Porsche_718_Cayman_GT4_Red_982.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 729
+ },
+ "Rolls-Royce Wraith": {
+  "id": "068",
+  "artist": "Calreyn88",
+  "title": "2021 Rolls Royce Wraith Black Badge.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Rolls_Royce_Wraith_Black_Badge.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 977
+ },
+ "Toyota Supra": {
+  "id": "069",
+  "artist": "Kevauto",
+  "title": "2020 Toyota Supra front NYIAS 2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Supra_front_NYIAS_2019.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 772
+ },
+ "W Motors Fenyr Supersport": {
+  "id": "070",
+  "artist": "Alexander Migl",
+  "title": "W Motors Fenyr Supersport III Genf 2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:W_Motors_Fenyr_Supersport_III_Genf_2018.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 963
+ },
+ "Mercedes-Benz SL 63 AMG": {
+  "id": "071",
+  "artist": "Alexander-93",
+  "title": "Mercedes-AMG SL 63 (R232) 1X7A7444.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_1X7A7444.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1496,
+  "height": 720,
+  "note": "Foto SL 63 R232 bermesin 4,0 L. Tahun CSV mungkin berbeda dari tahun pemasaran."
+ },
+ "Aston Martin DBS Superleggera": {
+  "id": "072",
+  "artist": "Calreyn88",
+  "title": "2020 Aston Martin DBS Superleggera Auto 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Aston_Martin_DBS_Superleggera_Auto_1.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 894
+ },
+ "Porsche Panamera Turbo S E-Hybrid": {
+  "id": "073",
+  "artist": "Alexander Migl",
+  "title": "Porsche 971 Panamera Turbo S E-Hybrid Sport Turismo Classic-Gala 2021 1X7A0234.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1483,
+  "height": 720,
+  "note": "Foto Turbo S E-Hybrid Sport Turismo generasi 971."
+ },
+ "Ferrari Portofino": {
+  "id": "074",
+  "artist": "Vauxford",
+  "title": "2019 Ferrari Portofino (1).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Ferrari_Portofino_(1).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 802
+ },
+ "Porsche Panamera Turbo S": {
+  "id": "075",
+  "artist": "Calreyn88",
+  "title": "2021 Porsche Panamera ST Turbo S.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Porsche_Panamera_ST_Turbo_S.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 919,
+  "note": "Foto Turbo S Sport Turismo generasi 971."
+ },
+ "BMW Z4 M40i": {
+  "id": "076",
+  "artist": "Vauxford",
+  "title": "2019 BMW Z4 M40i Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 865
+ },
+ "Audi RS 3": {
+  "id": "077",
+  "artist": "Alexander Migl",
+  "title": "Audi RS3 8Y Sedan IMG 6030.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS3_8Y_Sedan_IMG_6030.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1496,
+  "height": 720
+ },
+ "BMW M2 CS": {
+  "id": "078",
+  "artist": "MrWalkr",
+  "title": "2021 BMW M2 CS Blue.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_BMW_M2_CS_Blue.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 871
+ },
+ "Dodge Viper": {
+  "id": "079",
+  "artist": "Sarah Larson",
+  "title": "Red SRT Viper GTS facing left.jpg",
+  "license": "CC BY 2.0 it",
+  "origin": "https://commons.wikimedia.org/wiki/File:Red_SRT_Viper_GTS_facing_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0/it/deed.en",
+  "width": 1440,
+  "height": 1080
+ },
+ "Rimac C_Two": {
+  "id": "080",
+  "artist": "Branko Radovanović",
+  "title": "Rimac C Two 20180929 DSC 8816 (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Rimac_C_Two_20180929_DSC_8816_(cropped).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 961,
+  "note": "Foto mobil konsep C_Two. Data tahun mengikuti CSV."
+ },
+ "Shelby Cobra": {
+  "id": "081",
+  "artist": "Stahlkocher",
+  "title": "Shelby AC 427 Cobra vl blue.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "width": 1440,
+  "height": 769
+ },
+ "Tesla Model S Plaid": {
+  "id": "082",
+  "artist": "Alexander-93",
+  "title": "Tesla Model S Plaid Autofrühling Ulm IMG 9321 (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9321_(cropped).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 779
+ },
+ "Toyota GR Supra": {
+  "id": "083",
+  "artist": "Tokumeigakarinoaoshima",
+  "title": "The frontview of Toyota GR Supra RZ (3BA-DB42-ZRRW) with GR PARTS.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_GR_Supra_RZ_(3BA-DB42-ZRRW)_with_GR_PARTS.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "TVR Griffith": {
+  "id": "084",
+  "artist": "Andrew Bone",
+  "title": "TVR Griffith LE (2017) (38354185236).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:TVR_Griffith_LE_(2017)_(38354185236).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 826,
+  "note": "Foto Griffith LE yang diperkenalkan pada 2017. Tahun CSV tidak memverifikasi produksi."
+ },
+ "W Motors Lykan Hypersport": {
+  "id": "085",
+  "artist": "emperornie",
+  "title": "Lykan HyperSport (17674415112).jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Lykan_HyperSport_(17674415112).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 982
+ },
+ "Audi RS 6": {
+  "id": "086",
+  "artist": "Mr.choppers",
+  "title": "2021 Audi RS6 Avant in Nardo Gray, front right.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray,_front_right.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 953
+ },
+ "Porsche Taycan": {
+  "id": "087",
+  "artist": "Evnerd",
+  "title": "Porsche Taycan 2021021201.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_2021021201.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Mercedes-Benz AMG C 63": {
+  "id": "088",
+  "artist": "Alexander-93",
+  "title": "Mercedes-AMG C 63 (S205) IMG 9043.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63_(S205)_IMG_9043.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 724
+ },
+ "Audi RS 6 Avant": {
+  "id": "089",
+  "artist": "Alexander Migl",
+  "title": "Audi RS6 Avant C8 IMG 0344.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_IMG_0344.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 828
+ },
+ "Mercedes-AMG C 63 S Coupe": {
+  "id": "090",
+  "artist": "Matti Blume",
+  "title": "Mercedes-AMG C 63S Coupe, IAA 2017, Frankfurt (1Y7A3011).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63S_Coupe,_IAA_2017,_Frankfurt_(1Y7A3011).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Audi RS 7": {
+  "id": "091",
+  "artist": "Alexander Migl",
+  "title": "Audi RS7 C8 IMG 4323.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_IMG_4323.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 849
+ },
+ "Lamborghini Aventador S": {
+  "id": "092",
+  "artist": "Alexander Migl",
+  "title": "Lamborghini Aventador S coupe IMG 2922.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_coupe_IMG_2922.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1786,
+  "height": 720
+ },
+ "BMW M2 Competition": {
+  "id": "093",
+  "artist": "Tokumeigakarinoaoshima",
+  "title": "BMW M2 Competition (F87) front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_M2_Competition_(F87)_front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Mercedes-Benz S63 AMG": {
+  "id": "094",
+  "artist": "Mr.choppers",
+  "title": "2015 Mercedes-Benz S63 AMG Coupé, front left (US).jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_S63_AMG_Coup%C3%A9,_front_left_(US).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 874
+ },
+ "Porsche Taycan Turbo S": {
+  "id": "095",
+  "artist": "Alexander Migl",
+  "title": "Porsche Taycan Turbo S IMG 3471.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_IMG_3471.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1468,
+  "height": 720
+ },
+ "Ferrari 812 Superfast": {
+  "id": "096",
+  "artist": "Matti Blume",
+  "title": "Ferrari 812 Superfast, GIMS 2019, Le Grand-Saconnex (GIMS1324).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Ferrari_812_Superfast,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1324).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 810
+ },
+ "Audi R8 Spyder": {
+  "id": "097",
+  "artist": "Johannes Maximilian",
+  "title": "Audi R8 Spyder IAA 2019 JM 0581.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_R8_Spyder_IAA_2019_JM_0581.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Mercedes-Benz AMG GT R": {
+  "id": "098",
+  "artist": "Harvey Bold",
+  "title": "2020 Mercedes-Benz AMG GT R Premium - 3982cc 4.0 (585PS) Petrol - Brilliant Blue Magno - 03-2025, Front.jpg",
+  "license": "CC0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_AMG_GT_R_Premium_-_3982cc_4.0_(585PS)_Petrol_-_Brilliant_Blue_Magno_-_03-2025,_Front.jpg",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "width": 1440,
+  "height": 736
+ },
+ "Jaguar F-Type R": {
+  "id": "099",
+  "artist": "Alexander Migl",
+  "title": "2020 Jaguar F-Type 575 coupe Auto Zuerich 2021 IMG 0178.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Jaguar_F-Type_575_coupe_Auto_Zuerich_2021_IMG_0178.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 817
+ },
+ "Alfa Romeo 4C": {
+  "id": "100",
+  "artist": "Alexander-93",
+  "title": "Alfa Romeo 4C Coupé IMG 7312.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_4C_Coup%C3%A9_IMG_7312.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 723
+ },
+ "Dodge Charger SRT Hellcat": {
+  "id": "101",
+  "artist": "Sicnag",
+  "title": "2015 Dodge Charger SRT Hellcat (21607570552).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2015_Dodge_Charger_SRT_Hellcat_(21607570552).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Subaru WRX STI": {
+  "id": "102",
+  "artist": "Vauxford",
+  "title": "2015 Subaru WRX STi Type UK Symetrica 2.5 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2015_Subaru_WRX_STi_Type_UK_Symetrica_2.5_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1598,
+  "height": 720
+ },
+ "Porsche Panamera Turbo": {
+  "id": "103",
+  "artist": "Alexander Migl",
+  "title": "Porsche 971 Panamera Turbo 1X7A6497.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_Turbo_1X7A6497.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1543,
+  "height": 720
+ },
+ "Audi RS 5 Coupe": {
+  "id": "104",
+  "artist": "Jakub CA",
+  "title": "Audi RS5 Coupe (F5).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS5_Coupe_(F5).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Mercedes-Benz SLS AMG Black Series": {
+  "id": "105",
+  "artist": "Thesupermat",
+  "title": "RM Sotheby’s 2017 - Mercedes-Benz SLS AMG black series - 2014 - 003.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:RM_Sotheby%E2%80%99s_2017_-_Mercedes-Benz_SLS_AMG_black_series_-_2014_-_003.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 960,
+  "note": "Foto SLS AMG Black Series C197. Tahun 2021 dalam CSV perlu diverifikasi."
+ },
+ "Pagani Huayra Roadster BC": {
+  "id": "106",
+  "artist": "Bryan S",
+  "title": "Pagani Huayra BC Roadster.jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_BC_Roadster.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Pininfarina Battista": {
+  "id": "107",
+  "artist": "Mr.choppers",
+  "title": "2022 Pininfarina Battista in Oro Liquido and Nero Torino, front right.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Pininfarina_Battista_in_Oro_Liquido_and_Nero_Torino,_front_right.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 811
+ },
+ "Kia Stinger": {
+  "id": "108",
+  "artist": "Alexander Migl",
+  "title": "Kia Stinger Facelift IMG 4468.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Kia_Stinger_Facelift_IMG_4468.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1472,
+  "height": 720
+ },
+ "Tesla Model S": {
+  "id": "109",
+  "artist": "Dllu",
+  "title": "2021 Tesla Model S P2 Long Range front right view.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "McLaren 765LT": {
+  "id": "110",
+  "artist": "Liam Walker",
+  "title": "2020 McLaren 765LT 4.0.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_McLaren_765LT_4.0.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 727
+ },
+ "Dodge Challenger Hellcat Redeye": {
+  "id": "111",
+  "artist": "Noah Wulf",
+  "title": "2019-20 Dodge Challenger SRT Hellcat Redeye on Lone Mountain Rd.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019-20_Dodge_Challenger_SRT_Hellcat_Redeye_on_Lone_Mountain_Rd.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Lotus Evora": {
+  "id": "112",
+  "artist": "Mr.choppers",
+  "title": "2017 Lotus Evora 400, sky blue, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Lotus_Evora_400,_sky_blue,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 844
+ },
+ "Dodge Challenger Hellcat": {
+  "id": "113",
+  "artist": "Greg Gjerdingen",
+  "title": "2016 Dodge Challenger Hellcat (28456827004).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2016_Dodge_Challenger_Hellcat_(28456827004).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Lexus LC": {
+  "id": "114",
+  "artist": "M 93",
+  "title": "Lexus LC 500h – f 24062018.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "origin": "https://commons.wikimedia.org/wiki/File:Lexus_LC_500h_%E2%80%93_f_24062018.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "width": 1674,
+  "height": 720,
+  "note": "Foto LC 500h mewakili keluarga LC."
+ },
+ "Pagani Huayra BC": {
+  "id": "115",
+  "artist": "Mr.choppers",
+  "title": "2017 Pagani Huayra BC in Verde McLaren, front right.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Pagani_Huayra_BC_in_Verde_McLaren,_front_right.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 819
+ },
+ "Alpine A110": {
+  "id": "116",
+  "artist": "Vauxford",
+  "title": "2018 Alpine A110 Premiere Edition 1.8 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Alpine_A110_Premiere_Edition_1.8_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 855
+ },
+ "Mercedes-AMG C 63 S": {
+  "id": "117",
+  "artist": "Vauxford",
+  "title": "2016 Mercedes-AMG C 63 S Premium Automatic Coupe 4.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2016_Mercedes-AMG_C_63_S_Premium_Automatic_Coupe_4.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1729,
+  "height": 720
+ },
+ "Audi RS 5": {
+  "id": "118",
+  "artist": "OWS Photography",
+  "title": "Audi RS5 Sportback (F5) Washington DC Metro Area, USA (3).jpg",
+  "license": "CC BY 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS5_Sportback_(F5)_Washington_DC_Metro_Area,_USA_(3).jpg",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "width": 1440,
+  "height": 1152
+ },
+ "Dodge Viper ACR": {
+  "id": "119",
+  "artist": "MercurySable99",
+  "title": "2016 Dodge Viper ACR with Extreme Aero package, front left, 06-16-2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2016_Dodge_Viper_ACR_with_Extreme_Aero_package,_front_left,_06-16-2024.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 922
+ },
+ "Audi RS7 Sportback": {
+  "id": "120",
+  "artist": "Alexander Migl",
+  "title": "Audi RS7 C8 at IAA 2019 IMG 0309.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_at_IAA_2019_IMG_0309.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1603,
+  "height": 720
+ },
+ "BMW M4 Competition": {
+  "id": "121",
+  "artist": "LuvsMG481",
+  "title": "2021 BMW M4 Competition G82 front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_G82_front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1736,
+  "height": 720
+ },
+ "Dodge Charger Hellcat": {
+  "id": "122",
+  "artist": "Charles",
+  "title": "Dodge Charger SRT Hellcat (2020) (54044432352).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Dodge_Charger_SRT_Hellcat_(2020)_(54044432352).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 983
+ },
+ "Koenigsegg Jesko Absolut": {
+  "id": "123",
+  "artist": "MrWalkr",
+  "title": "2025 Koenigsegg Jesko Absolut 7389 FOS25.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2025_Koenigsegg_Jesko_Absolut_7389_FOS25.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 909
+ },
+ "Lotus Evija": {
+  "id": "124",
+  "artist": "Liam Walker",
+  "title": "2020 Lotus Evija.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Lotus_Evija.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 780
+ },
+ "Mercedes-Benz AMG GT Black Series": {
+  "id": "125",
+  "artist": "MrWalkr",
+  "title": "2021 Mercedes-AMG GT Black Series.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-AMG_GT_Black_Series.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 807
+ },
+ "McLaren 600LT Spider": {
+  "id": "126",
+  "artist": "Alexander Migl",
+  "title": "McLaren 600LT Spider MSO Genf 2019 1Y7A5301.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:McLaren_600LT_Spider_MSO_Genf_2019_1Y7A5301.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1651,
+  "height": 720
+ },
+ "Chevrolet Camaro SS 1LE": {
+  "id": "127",
+  "artist": "Robert Yorde",
+  "title": "-151, 2018 Chevrolet Camaro SS 1LE, TT-S2, Novice (53919871373).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:-151,_2018_Chevrolet_Camaro_SS_1LE,_TT-S2,_Novice_(53919871373).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 1152
+ },
+ "McLaren Speedtail": {
+  "id": "128",
+  "artist": "el.guy08_11",
+  "title": "2019 McLaren Speedtail (Rob Melville) (cropped-2).jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_McLaren_Speedtail_(Rob_Melville)_(cropped-2).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 961
+ },
+ "Lamborghini Sián": {
+  "id": "129",
+  "artist": "Calreyn88",
+  "title": "2022 Lamborghini Sian 4.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Sian_4.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 770
+ },
+ "Mercedes-Benz SLC 43": {
+  "id": "130",
+  "artist": "Mr.choppers",
+  "title": "2017 Mercedes-Benz AMG SLC43 in Selenite Gray Metallic, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_AMG_SLC43_in_Selenite_Gray_Metallic,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 831
+ },
+ "Porsche 718 Boxster": {
+  "id": "131",
+  "artist": "Alexander Migl",
+  "title": "Porsche 718 Boxster GTS 4.0 1X7A0320.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_GTS_4.0_1X7A0320.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 726
+ },
+ "Ferrari F8 Spider": {
+  "id": "132",
+  "artist": "Alexander Migl",
+  "title": "Ferrari F8 Spider IMG 2940.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Ferrari_F8_Spider_IMG_2940.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1693,
+  "height": 720
+ },
+ "Alfa Romeo 4C Spider": {
+  "id": "133",
+  "artist": "Thesupermat",
+  "title": "Alfa Romeo 4C Spider - Mondial de l'Automobile de Paris 2014 - 001.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_4C_Spider_-_Mondial_de_l%27Automobile_de_Paris_2014_-_001.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 960
+ },
+ "Audi RS5 Coupe": {
+  "id": "134",
+  "artist": "OWS Photography",
+  "title": "Audi RS5 Coupé (F5) Washington DC Metro Area, USA.jpg",
+  "license": "CC BY 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS5_Coup%C3%A9_(F5)_Washington_DC_Metro_Area,_USA.jpg",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "width": 1440,
+  "height": 1152
+ },
+ "Mercedes-AMG C63 S Coupe": {
+  "id": "135",
+  "artist": "Tokumeigakarinoaoshima",
+  "title": "Mercedes-AMG C 63 S Coupé (C205).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63_S_Coup%C3%A9_(C205).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Audi TT RS Coupe": {
+  "id": "136",
+  "artist": "Vauxford",
+  "title": "2018 Audi TT RS Coupe.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Audi_TT_RS_Coupe.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 825
+ },
+ "BMW M4 Coupe": {
+  "id": "137",
+  "artist": "Alexander Migl",
+  "title": "BMW M4 (G82) 1X7A0155.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_1X7A0155.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 749
+ },
+ "Ultima RS": {
+  "id": "138",
+  "artist": "Calreyn88",
+  "title": "2021 Ultima RS 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Ultima_RS_1.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 739
+ },
+ "W Motors Fenyr SuperSport": {
+  "id": "139",
+  "artist": "Vauxford",
+  "title": "2018 W Motors Fenyr SuperSport 3.8 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_W_Motors_Fenyr_SuperSport_3.8_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 830
+ },
+ "Bugatti Chiron Super Sport 300+": {
+  "id": "140",
+  "artist": "Liam Walker",
+  "title": "2020 Bugatti Chiron Super Sport 300+ Prototype.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2020_Bugatti_Chiron_Super_Sport_300%2B_Prototype.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 886,
+  "note": "Foto prototipe Super Sport 300+."
+ },
+ "McLaren Senna": {
+  "id": "141",
+  "artist": "Alexander Migl",
+  "title": "McLaren Senna IMG 3279.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_IMG_3279.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 725
+ },
+ "Audi RS 7 Sportback": {
+  "id": "142",
+  "artist": "Alexander Migl",
+  "title": "Audi RS7 C8 IMG 2068.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_IMG_2068.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 877
+ },
+ "Mercedes-Benz AMG C 63 S": {
+  "id": "143",
+  "artist": "Tokumeigakarinoaoshima",
+  "title": "Mercedes-AMG C63 S Edition 1 (W205) front.JPG",
+  "license": "CC0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C63_S_Edition_1_(W205)_front.JPG",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "width": 1440,
+  "height": 1017
+ },
+ "Chevrolet Corvette Z06": {
+  "id": "144",
+  "artist": "UltraTech66",
+  "title": "2023 Chevrolet Corvette Z06.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Corvette_Z06.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 903
+ },
+ "Mercedes-Benz AMG GT 63 S": {
+  "id": "145",
+  "artist": "Alexander-93",
+  "title": "Mercedes-AMG GT 63 S (Facelift) 1X7A7353.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_63_S_(Facelift)_1X7A7353.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 729
+ },
+ "Ferrari Portofino M": {
+  "id": "146",
+  "artist": "Alexander Migl",
+  "title": "Ferrari Portofino M IMG 4351.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_M_IMG_4351.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1539,
+  "height": 720
+ },
+ "Mercedes-Benz SL": {
+  "id": "147",
+  "artist": "Alexander-93",
+  "title": "Mercedes-AMG SL 63 (R232) IMG 0213.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_IMG_0213.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1613,
+  "height": 720
+ },
+ "Chevrolet Camaro": {
+  "id": "148",
+  "artist": "Kevauto",
+  "title": "2018 Chevrolet Camaro RS coupe front 5.31.18.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Camaro_RS_coupe_front_5.31.18.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 742
+ },
+ "Rolls-Royce Dawn": {
+  "id": "149",
+  "artist": "Rutger van der Maar",
+  "title": "Rolls-Royce Dawn front.jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Dawn_front.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 941
+ },
+ "Bugatti Chiron Pur Sport": {
+  "id": "150",
+  "artist": "MrWalkr",
+  "title": "Bugatti Chiron Pur Sport.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Pur_Sport.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 898
+ },
+ "Mercedes-AMG GT Black Series": {
+  "id": "151",
+  "artist": "MrWalkr",
+  "title": "2021 Mercedes-AMG GT Black Series at FOS 2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-AMG_GT_Black_Series_at_FOS_2021.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 877
+ },
+ "Nissan 400Z": {
+  "id": "152",
+  "artist": "Mr.choppers",
+  "title": "2023 Nissan Z Performance in Seiran Blue, front right (NYIAS 2022).jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Z_Performance_in_Seiran_Blue,_front_right_(NYIAS_2022).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 850,
+  "note": "Sumber foto menyebut Nissan Z Performance (RZ34). 400Z adalah label CSV."
+ },
+ "Audi RS6": {
+  "id": "153",
+  "artist": "Alexander Migl",
+  "title": "Audi RS6 Avant C8 1X7A0305.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_1X7A0305.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 758
+ },
+ "Mercedes-Benz GT 63": {
+  "id": "154",
+  "artist": "Alexander Migl",
+  "title": "Mercedes-AMG GT 63 IMG 2690.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_63_IMG_2690.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1449,
+  "height": 720
+ },
+ "Porsche 918 Spyder": {
+  "id": "155",
+  "artist": "Edvvc",
+  "title": "2014 Porsche 918 Spyder - Weissach Package.jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2014_Porsche_918_Spyder_-_Weissach_Package.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 810
+ },
+ "Bentley Continental GT Speed": {
+  "id": "156",
+  "artist": "MrWalkr",
+  "title": "2021 Bentley Continental GT Speed.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2021_Bentley_Continental_GT_Speed.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 927
+ },
+ "Dodge Challenger": {
+  "id": "157",
+  "artist": "Calreyn88",
+  "title": "2019 Dodge Challenger.jpg",
+  "license": "CC BY 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Dodge_Challenger.jpg",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "width": 1440,
+  "height": 957
+ },
+ "Porsche 911 Turbo S": {
+  "id": "158",
+  "artist": "Alexander Migl",
+  "title": "Porsche 992 Turbo S 1X7A0411.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Porsche_992_Turbo_S_1X7A0411.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1518,
+  "height": 720
+ },
+ "BMW M5 Competition": {
+  "id": "159",
+  "artist": "Alexander Migl",
+  "title": "BMW M5 Competition IMG 3371.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_IMG_3371.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 957
+ },
+ "Audi RS6 Avant": {
+  "id": "160",
+  "artist": "Alexander Migl",
+  "title": "Audi RS6 Avant C8 at IAA 2019 IMG 0304.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_at_IAA_2019_IMG_0304.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 803
+ },
+ "BMW Z4 Roadster": {
+  "id": "161",
+  "artist": "Alexander Migl",
+  "title": "BMW G29 Z4 M40i IMG 0027.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_IMG_0027.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 781
+ },
+ "Chevrolet Camaro SS Convertible": {
+  "id": "162",
+  "artist": "RL GNZLZ",
+  "title": "Chevrolet Camaro SS Convertible 2018.jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_SS_Convertible_2018.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 859
+ },
+ "Nissan 370Z Coupe": {
+  "id": "163",
+  "artist": "hugh llewelyn",
+  "title": "2019 Nissan 370Z Coupe.jpg",
+  "license": "CC BY-SA 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Nissan_370Z_Coupe.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+  "width": 1440,
+  "height": 1080
+ },
+ "Mercedes-AMG GT 63 S": {
+  "id": "164",
+  "artist": "Calreyn88",
+  "title": "2019 Mercedes AMG GT 4 Door 63 S Premium 4MATIC+ Auto.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Mercedes_AMG_GT_4_Door_63_S_Premium_4MATIC%2B_Auto.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 961
+ },
+ "McLaren 570S Spider": {
+  "id": "165",
+  "artist": "More Cars",
+  "title": "McLaren 570S Spider (37259107741).jpg",
+  "license": "CC BY 2.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:McLaren_570S_Spider_(37259107741).jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "width": 1440,
+  "height": 810
+ },
+ "Mercedes-Benz C 63 AMG": {
+  "id": "166",
+  "artist": "Dinkun Chen",
+  "title": "MERCEDES-AMG C63 (C205) China.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:MERCEDES-AMG_C63_(C205)_China.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 755
+ },
+ "Dodge Challenger R/T": {
+  "id": "167",
+  "artist": "Elise240SX",
+  "title": "2019 Dodge Challenger RT in White Knuckle, Front Left, 04-21-2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2019_Dodge_Challenger_RT_in_White_Knuckle,_Front_Left,_04-21-2022.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 838
+ },
+ "Tesla Roadster": {
+  "id": "168",
+  "artist": "Smnt",
+  "title": "Tesla roadster 2020 prototype (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Tesla_roadster_2020_prototype_(cropped).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 817,
+  "note": "Prototipe Roadster generasi kedua. Tahun 2022 adalah label dataset, bukan bukti penjualan."
+ },
+ "Mercedes-Benz C63 S AMG": {
+  "id": "169",
+  "artist": "Calreyn88",
+  "title": "2022 Mercedes C63 S AMG Final Edition Auto 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Mercedes_C63_S_AMG_Final_Edition_Auto_1.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 1079
+ },
+ "Mercedes-Benz AMG C43 Coupe": {
+  "id": "170",
+  "artist": "Vauxford",
+  "title": "2017 Mercedes-AMG C43 Coupe Premium+ 4MATIC 3.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-AMG_C43_Coupe_Premium%2B_4MATIC_3.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 798
+ },
+ "Mercedes-Benz AMG A45": {
+  "id": "171",
+  "artist": "Alexander Migl",
+  "title": "Mercedes-AMG A 45 S 4MATIC+ (W177) 1X7A0310.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_A_45_S_4MATIC%2B_(W177)_1X7A0310.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 801
+ },
+ "Rolls-Royce Ghost": {
+  "id": "172",
+  "artist": "Mr.choppers",
+  "title": "2022 Rolls-Royce Ghost Black Badge in Arctic White, front left.jpg",
+  "license": "CC BY-SA 3.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White,_front_left.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "width": 1440,
+  "height": 825
+ },
+ "Dodge Charger": {
+  "id": "173",
+  "artist": "Elise240SX",
+  "title": "2023 Dodge Charger SRT Hellcat Widebody Jailbreak in Granite Crystal Metallic, Front Right, 08-15-2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Charger_SRT_Hellcat_Widebody_Jailbreak_in_Granite_Crystal_Metallic,_Front_Right,_08-15-2023.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 782
+ },
+ "Porsche Panamera GTS": {
+  "id": "174",
+  "artist": "Calreyn88",
+  "title": "2023 Porsche Panamera ST GTS.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2023_Porsche_Panamera_ST_GTS.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1472,
+  "height": 720,
+  "note": "Foto GTS Sport Turismo generasi 971."
+ },
+ "Mercedes-Benz AMG GT 4-Door Coupe": {
+  "id": "175",
+  "artist": "Dinkun Chen",
+  "title": "MERCEDES-AMG GT 4 DOOR (X290) China (3).jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:MERCEDES-AMG_GT_4_DOOR_(X290)_China_(3).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 800
+ },
+ "Mercedes-AMG C63 S": {
+  "id": "176",
+  "artist": "OWS Photography",
+  "title": "Mercedes-AMG C63 S Sedan (W205) Washington DC Metro Area, USA (1).jpg",
+  "license": "CC BY 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C63_S_Sedan_(W205)_Washington_DC_Metro_Area,_USA_(1).jpg",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "width": 1440,
+  "height": 1152
+ },
+ "Maserati MC20": {
+  "id": "177",
+  "artist": "Alexander Migl",
+  "title": "Maserati MC20 IAA 2021 1X7A0087.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_IAA_2021_1X7A0087.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 887
+ },
+ "Ford Mustang": {
+  "id": "178",
+  "artist": "Vauxford",
+  "title": "2018 Ford Mustang GT 5.0 Front.jpg",
+  "license": "CC BY-SA 4.0",
+  "origin": "https://commons.wikimedia.org/wiki/File:2018_Ford_Mustang_GT_5.0_Front.jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "width": 1440,
+  "height": 763
+ }
+}

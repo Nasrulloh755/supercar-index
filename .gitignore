@@ -5,3 +5,15 @@ node_modules/
 __pycache__/
 *.log
 screenshots/
+*.pem
+*.key
+*.p12
+*.pfx
+*.bundle
+*.zip
+.npmrc
+.auth/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

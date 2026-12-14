@@ -8,8 +8,13 @@
   <title>SUPERCAR INDEX — Galeri &amp; Analitik Mobil Sport</title>
   <link rel="icon" href="assets/mark.svg">
   <link rel="preload" as="font" href="vendor/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/audi.webp">
+  <link rel="preload" as="image" href="photos/052.webp">
+  <link rel="preload" as="fetch" href="cars.json" crossorigin>
+  <link rel="preload" as="fetch" href="photos.json" crossorigin>
+  <link rel="modulepreload" href="gallery.js">
+  <link rel="modulepreload" href="charts.js">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="collection.css">
   <script defer src="vendor/chart.js"></script>
   <script type="module" src="app.js"></script>
 </head>
@@ -18,6 +23,7 @@
     <a class="brand" href="#ringkasan"><img width="42" height="27" src="assets/mark.svg" alt=""><strong>SUPERCAR</strong> INDEX</a>
     <nav class="glass" aria-label="Utama">
       <a href="#ringkasan" aria-current="location"><i data-icon="home"></i>Ringkasan</a>
+      <a href="#galeri"><i data-icon="car"></i>Galeri</a>
       <a href="#analitik"><i data-icon="chart"></i>Analitik</a>
       <a href="#katalog"><i data-icon="grid"></i>Katalog</a>
     </nav>
@@ -28,12 +34,12 @@
   </header>
   <main>
     <section id="ringkasan" aria-label="Ringkasan">
-      <div class="stage" aria-label="Galeri pilihan" role="region">
-        <div class="scene"><img src="assets/audi.webp" fetchpriority="high" alt="Ilustrasi Audi R8" width="1672" height="941"></div>
+      <div class="stage" aria-label="Penampil model" role="region">
+        <div class="scene"><img src="photos/052.webp" fetchpriority="high" alt="McLaren 600LT"></div>
         <div class="glow"></div>
         <div class="heading">
           <div class="emblem" aria-hidden="true"></div>
-          <h1><button id="featured" aria-haspopup="dialog"><span id="carname" aria-live="polite">SUPERCAR INDEX</span><i data-icon="down"></i></button></h1>
+          <h1><button id="featured" aria-haspopup="dialog"><span id="carname" aria-live="polite">McLaren 600LT</span><i data-icon="down"></i></button></h1>
         </div>
         <dl id="specs"></dl>
         <div class="zoom">
@@ -41,6 +47,7 @@
           <button class="round glass" id="minus" aria-label="Perkecil"><i data-icon="minus"></i></button>
           <button class="round glass" id="expand" aria-label="Layar penuh"><i data-icon="expand"></i></button>
         </div>
+        <a class="credit" target="_blank" rel="noopener"></a>
         <div class="arc" aria-hidden="true"></div>
         <div class="pager">
           <button class="round glass" id="prev" aria-label="Mobil sebelumnya"><i data-icon="left"></i></button>
@@ -50,6 +57,18 @@
       </div>
       <div id="status" role="status">Memuat data…</div>
       <div class="wrap" id="stats" aria-live="polite"></div>
+    </section>
+    <section class="wrap" id="galeri" aria-labelledby="gallery-title">
+      <div class="title"><h2 id="gallery-title">Galeri <small id="model-count"></small></h2>
+        <button class="glass filter" data-filter><i data-icon="tune"></i>Filter<b hidden></b></button>
+      </div>
+      <div class="searchbar">
+        <label><i data-icon="search"></i><input type="search" id="find" maxlength="50" placeholder="Cari merek atau model" aria-label="Cari di galeri"></label>
+        <select id="order" aria-label="Urutan galeri"><option value="featured">Pilihan galeri</option><option value="az">Merek A–Z</option><option value="za">Merek Z–A</option></select>
+      </div>
+      <div class="selection"></div>
+      <div id="collection"></div>
+      <div id="gallery-pages" class="pages"></div>
     </section>
     <section class="wrap" id="analitik">
       <div class="title"><h2>Analitik</h2><button class="glass filter" data-filter><i data-icon="tune"></i>Filter<b hidden></b></button></div>
@@ -75,7 +94,7 @@
       <div class="selection"></div>
       <div class="glass sheet">
         <table aria-label="Spesifikasi kendaraan"><thead><tr><th>Mobil</th><th>Tahun</th><th>Mesin</th><th>Tenaga</th><th>Torsi</th><th>0–60 mph</th><th>Harga (USD)</th><th aria-label="Detail"></th></tr></thead><tbody></tbody></table>
-        <div class="pages"></div>
+        <div class="pages" id="catalog-pages"></div>
       </div>
     </section>
   </main>
